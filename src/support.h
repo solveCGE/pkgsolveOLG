@@ -2,6 +2,7 @@ using namespace Rcpp;
 using namespace std;
 #include <sys/time.h>  // Not needed in LINUX as already loaded in armadillo, but needed in WIN
 #include <chrono>
+#include <memory>
 
 // some macro switches here
 #define ___USEFIXED___
